@@ -139,9 +139,8 @@ Automatically tag customer support tickets into categories using a lightweight r
 ---
 
 ## 👤 Author  
-**Usman Ameer**  
+**Abdul Moeed**  
 AI/ML Intern – DevelopersHub Corporation  
-GitHub: [@Usman61-undercover](https://github.com/Usman61-undercover)
+GitHub: [@abdulmoeed13-stack](https://github.com/abdulmoeedbsce13-stack)
 =======
 # Intership_AI-ML_Tasks
->>>>>>> aa0f7248d25130b79670ce20fb101ca0369aa018
