@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 AI/ML Internship Tasks  
 This repository contains all tasks completed as part of my AI/ML Engineering Internship at DevelopersHub Corporation. Each task explores a unique aspect of machine learning including text classification, customer behavior prediction, and rule-based natural language processing.
 
@@ -141,3 +142,6 @@ Automatically tag customer support tickets into categories using a lightweight r
 **Usman Ameer**  
 AI/ML Intern – DevelopersHub Corporation  
 GitHub: [@Usman61-undercover](https://github.com/Usman61-undercover)
+=======
+# Intership_AI-ML_Tasks
+>>>>>>> aa0f7248d25130b79670ce20fb101ca0369aa018
