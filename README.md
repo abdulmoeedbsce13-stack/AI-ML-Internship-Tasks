@@ -10,7 +10,7 @@ This repository contains all tasks completed as part of my AI/ML Engineering Int
 |----------|--------------------------------------|--------------------------|-------------------|-------------------------------------------|
 | Task 1   | News Topic Classifier                | BERT (Transformer)       | Text Classification | News Category (World, Sports, etc.)       |
 | Task 2   | Customer Churn Prediction            | Random Forest            | Classification    | Predicts churn (Yes/No)                   |
-| Task 3   | Auto Tagging Support Tickets         | Rule-based NLP           | Text Tagging      | Top 3 Relevant Tags per Ticket            |
+| Task 5   | Auto Tagging Support Tickets         | Rule-based NLP           | Text Tagging      | Top 3 Relevant Tags per Ticket            |
 
 ---
 
@@ -91,7 +91,7 @@ Build a machine learning pipeline to predict customer churn using the Telco Cust
 
 ---
 
-# 🎫 Task 3: Auto Tagging Support Tickets (Rule-Based NLP)
+# 🎫 Task 5: Auto Tagging Support Tickets (Rule-Based NLP)
 
 ## 🎯 Objective  
 Automatically tag customer support tickets into categories using a lightweight rule-based NLP approach.
